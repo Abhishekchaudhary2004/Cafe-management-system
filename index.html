@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Cafe | Premium Coffee & Pastries</title>
+    <meta name="description" content="Experience the finest artisanal coffee and freshly baked pastries at Aura Cafe.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css?v=1.1">
+</head>
+
+<body>
+    <!-- Setup Background Pattern or Gradient -->
+    <div class="bg-overlay"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-mug-hot"></i> Aura<span>Cafe</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="cart-btn" aria-label="View Cart">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80"
+                    alt="Coffee background" class="parallax-bg">
+            </div>
+            <div class="container hero-content fade-up">
+                <div class="glass-panel">
+                    <span class="subtitle">Artisanal Experience</span>
+                    <h1>Awaken your senses with <span class="highlight">Perfect Blend</span></h1>
+                    <p>Discover the rich flavors of our hand-roasted coffee beans and artisanal pastries in a cozy,
+                        modern atmosphere.</p>
+                    <div class="hero-btns">
+                        <a href="#menu" class="btn btn-primary">Explore Menu <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#about" class="btn btn-secondary">Reserve a Table</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features/About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <div class="section-title fade-up">
+                    <span class="subtitle">Our Story</span>
+                    <h2>More Than Just Coffee</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card fade-up" style="transition-delay: 100ms;">
+                        <div class="icon-wrap">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h3>Ethically Sourced</h3>
+                        <p>We partner with fair-trade farms to bring you beans that are kind to the earth and the
+                            farmers.</p>
+                    </div>
+                    <div class="feature-card fade-up" style="transition-delay: 200ms;">
+                        <div class="icon-wrap">
+                            <i class="fa-solid fa-fire-burner"></i>
+                        </div>
+                        <h3>In-House Roasted</h3>
+                        <p>Our master roasters craft perfect profiles daily to guarantee your cup is always at peak
+                            freshness.</p>
+                    </div>
+                    <div class="feature-card fade-up" style="transition-delay: 300ms;">
+                        <div class="icon-wrap">
+                            <i class="fa-solid fa-cookie-bite"></i>
+                        </div>
+                        <h3>Artisan Pastries</h3>
+                        <p>Baked fresh every morning using traditional techniques and the finest local ingredients.</p>
+                    </div>
+                </div>
+
+                <!-- Expanding Story Section -->
+                <div class="story-expand-btn-container text-center mt-4 fade-up">
+                    <button id="read-more-story-btn" class="btn btn-outline">Read More About Us</button>
+                </div>
+
+                <div id="expanded-story" class="hidden-section">
+                    <div class="features-grid mt-4">
+                        <div class="feature-card">
+                            <div class="icon-wrap"><i class="fa-solid fa-mug-hot"></i></div>
+                            <h3>Expert Baristas</h3>
+                            <p>Our baristas are trained artists, passionate about pouring the perfect cup every single
+                                time.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrap"><i class="fa-solid fa-couch"></i></div>
+                            <h3>Cozy Ambience</h3>
+                            <p>A space designed for comfort, whether you're working, reading, or catching up with
+                                friends.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrap"><i class="fa-solid fa-leaf"></i></div>
+                            <h3>Sustainable Practices</h3>
+                            <p>Committed to zero waste and eco-friendly packaging to keep our planet green.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrap"><i class="fa-solid fa-users"></i></div>
+                            <h3>Community Space</h3>
+                            <p>A vibrant hub for local artists, musicians, and creatives to share their passion.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Menu Section -->
+        <section id="menu" class="popular-menu section-padding">
+            <div class="container">
+                <div class="section-title fade-up">
+                    <span class="subtitle">Crowd Favorites</span>
+                    <h2>Signature Delights</h2>
+                    <p>A glimpse into our most loved creations.</p>
+                </div>
+
+                <div class="menu-grid">
+                    <!-- Item 1 -->
+                    <div class="menu-item-card fade-up" style="transition-delay: 100ms;">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Caramel Macchiato">
+                            <button class="add-to-cart-quick" aria-label="Add to cart"><i
+                                    class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Caramel Macchiato</h3>
+                                <span class="price">$5.50</span>
+                            </div>
+                            <p>Espresso, steamed milk, and vanilla syrup, topped with caramel drizzle.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="menu-item-card fade-up" style="transition-delay: 200ms;">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1549996647-190b679b33d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Butter Croissant">
+                            <button class="add-to-cart-quick" aria-label="Add to cart"><i
+                                    class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Classic Croissant</h3>
+                                <span class="price">$3.75</span>
+                            </div>
+                            <p>Flaky, buttery, and baked to a perfect golden brown. A morning essential.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="menu-item-card fade-up" style="transition-delay: 300ms;">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Matcha Latte">
+                            <button class="add-to-cart-quick" aria-label="Add to cart"><i
+                                    class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Matcha Oat Latte</h3>
+                                <span class="price">$6.00</span>
+                            </div>
+                            <p>Ceremonial grade matcha blended with creamy oat milk and a touch of honey.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4 fade-up full-menu-action">
+                    <button id="view-full-menu-btn" class="btn btn-outline">Explore Full Menu</button>
+                </div>
+
+                <!-- Full Interactive Menu (Hidden by default) -->
+                <div id="full-menu-section" class="hidden-section">
+                    <div class="menu-tabs">
+                        <button class="tab-btn active" data-category="all">All</button>
+                        <button class="tab-btn" data-category="hot-coffee">Hot Coffee</button>
+                        <button class="tab-btn" data-category="cold-coffee">Cold Coffee</button>
+                        <button class="tab-btn" data-category="tea">Teas</button>
+                        <button class="tab-btn" data-category="bakery">Bakery</button>
+                    </div>
+
+                    <div id="dynamic-menu-grid" class="menu-grid full-menu-grid">
+                        <!-- Items will be injected here via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter / Call to Action -->
+        <section class="cta-section section-padding">
+            <div class="container">
+                <div class="cta-box fade-up">
+                    <div class="cta-text">
+                        <h2>Join the Coffee Club</h2>
+                        <p>Subscribe to get 10% off your first order and exclusive updates safely to your inbox.</p>
+                    </div>
+                    <form class="cta-form" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fa-solid fa-mug-hot"></i> Aura<span>Cafe</span>
+                    </a>
+                    <p>Where passion meets perfection in every cup. Elevating your daily ritual since 2024.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> 123 Coffee Lane, Brew City, BC 45678</li>
+                        <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fa-solid fa-envelope"></i> hello@auracafe.com</li>
+                    </ul>
+                </div>
+
+                <div class="footer-hours">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li><span>Mon - Fri:</span> 7:00 AM - 8:00 PM</li>
+                        <li><span>Saturday:</span> 8:00 AM - 9:00 PM</li>
+                        <li><span>Sunday:</span> 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aura Cafe. All Rights Reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart" style="color: var(--accent);"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/data.js?v=1.2"></script>
+    <script src="js/script.js?v=1.2"></script>
+</body>
+
+</html>
